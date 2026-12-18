@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Surya D - Aspiring Software Developer Portfolio">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>Surya D | Software Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="cyber-grid-bg">
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Surya<span>D</span></a>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle"
+                aria-label="Switch to light theme">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+
+            <div class="hero-content reveal">
+                <span class="welcome-text">WELCOME TO MY PORTFOLIO</span>
+
+                <h1>Hi, I'm <span class="highlight">Surya D</span></h1>
+
+                <h3>Aspiring Software Developer</h3>
+
+                <p>
+                    Passionate about programming, web development,
+                    problem-solving and building useful applications.
+                    I enjoy learning new technologies and developing
+                    efficient software solutions.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://github.com/SR1290"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/surya-d2005"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary-btn">
+                        Contact Me <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="assets/Surya_Resume.pdf.pdf"
+                       class="btn outline-btn"
+                       download>
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-photo-container reveal">
+                <div class="photo-frame">
+                    <img src="assets/profile.jpg.jpeg"
+                         alt="Surya D Profile Picture"
+                         class="profile-photo">
+                </div>
+                <p class="photo-caption">Developer | Learner | Problem Solver</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-heading reveal">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About <span class="highlight">Me</span></h2>
+        </div>
+
+        <div class="about-card reveal">
+            <p>
+                Hello! I'm Surya D, an aspiring software developer
+                interested in web development, programming and
+                modern technologies.
+            </p>
+            <p>
+                I have experience working with Java, Python, C, C++,
+                HTML, CSS, JavaScript and database technologies.
+                I enjoy creating practical applications, solving
+                problems and continuously improving my technical skills.
+            </p>
+            <p>
+                My goal is to begin my career as a software developer
+                and contribute to real-world software projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-heading reveal">
+            <span class="section-label">WHAT I KNOW</span>
+            <h2>Technical <span class="highlight">Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skills-box reveal">
+                <h3><i class="fas fa-code"></i> Programming</h3>
+                <ul>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>C / C++</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+
+            <div class="skills-box reveal">
+                <h3><i class="fas fa-globe"></i> Web Development</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                </ul>
+            </div>
+
+            <div class="skills-box reveal">
+                <h3><i class="fas fa-database"></i> Database</h3>
+                <ul>
+                    <li>MongoDB</li>
+                    <li>MySQL</li>
+                    <li>DBMS</li>
+                </ul>
+            </div>
+
+            <div class="skills-box reveal">
+                <h3><i class="fas fa-tools"></i> Tools & Concepts</h3>
+                <ul>
+                    <li>GitHub</li>
+                    <li>VS Code</li>
+                    <li>Object-Oriented Programming</li>
+                    <li>File Handling</li>
+                    <li>Problem Solving</li>
+                    <li>Debugging</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-heading reveal">
+            <span class="section-label">MY RECENT WORK</span>
+            <h2>My <span class="highlight">Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card reveal">
+                <div class="project-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+
+                <h3>Surplus Food Redistribution Platform</h3>
+
+                <div class="tech-tags">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express.js</span>
+                    <span class="tech-tag">MongoDB</span>
+                </div>
+
+                <p>
+                    Developed a web-based platform to connect food donors
+                    with recipients such as NGOs and shelters. The system
+                    supports food listings, recipient requests and
+                    matching based on food availability and location.
+                </p>
+
+                <div class="project-links">
+                    <!-- Replace these URLs after deployment -->
+                    <a href="https://your-surplus-project.netlify.app"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+
+                    <a href="https://github.com/SR1290/Surplus-Food-Redistribution-Platform"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-btn outline-project-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal">
+                <div class="project-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <h3>Student Grade Management System</h3>
+
+                <div class="tech-tags">
+                    <span class="tech-tag">Java</span>
+                    <span class="tech-tag">OOP</span>
+                    <span class="tech-tag">ArrayList</span>
+                    <span class="tech-tag">File Handling</span>
+                </div>
+
+                <p>
+                    Developed a Java-based console application to manage
+                    student academic records. Implemented features to add,
+                    search and display student details, calculate grades
+                    and averages, and store records using file handling.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://github.com/SR1290/25MCA111_JAVA_PROBLEM_SOLVING/tree/master/grade-management"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-btn">
+                        <i class="fab fa-github"></i> View Code
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="section-heading reveal">
+            <span class="section-label">MY ACADEMIC JOURNEY</span>
+            <h2>My <span class="highlight">Education</span></h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Master of Computer Applications (MCA)</h3>
+                    <p class="institute">
+                        KGISL Institute of Information Management, Coimbatore
+                    </p>
+                    <span class="date">Pursuing</span>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>B.Sc. Computer Science</h3>
+                    <p class="institute">
+                        SIR C.V. Raman College of Arts & Science, Coimbatore
+                    </p>
+                    <span class="date">2022 - 2025</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-heading reveal">
+            <span class="section-label">LET'S CONNECT</span>
+            <h2>Contact <span class="highlight">Me</span></h2>
+        </div>
+
+        <p class="contact-subtitle reveal">
+            Feel free to contact me for job opportunities,
+            collaborations or project discussions.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info-box reveal">
+                <h3>Get In Touch</h3>
+
+                <p>
+                    I am interested in new opportunities and
+                    collaborating on innovative projects.
+                </p>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:dhamosuriya@gmail.com">
+                            dhamosuriya@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fab fa-linkedin"></i>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <a href="https://www.linkedin.com/in/surya-d2005"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/SR1290"
+                           target="_blank" rel="noopener noreferrer">
+                            Visit GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-box reveal">
+                <!-- Replace YOUR_FORMSPREE_ID with your actual ID -->
+                
+<form id="contact-form" class="message-form">
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <input type="email" name="email"
+           placeholder="Your Email" required>
+
+    <input type="text" name="subject"
+           placeholder="Subject" required>
+
+    <textarea name="message" rows="5"
+              placeholder="Your Message..."
+              required></textarea>
+
+    <button type="submit" class="submit-btn" id="submit-btn">
+        Send Message
+        <i class="fas fa-paper-plane"></i>
+    </button>
+
+    <p id="form-status" role="status" aria-live="polite"></p>
+
+</form>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Developed by <span class="highlight">Surya D</span></p>
+        <p>&copy; <span id="year"></span> All Rights Reserved.</p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
